@@ -61,6 +61,7 @@ function view(ctl, params) {
     nodes.push(createCheckbox.call(this, "hideBadge", "Hide badge counter on the toolbar icon"));
     nodes.push(createInput.call(this, "username", "Default username", "john.smith"));
     nodes.push(createInput.call(this, "gpgPath", "Custom gpg binary", "/path/to/gpg"));
+    nodes.push(createInput.call(this, "gitPath", "Custom git binary", "/path/to/git"));
 
     nodes.push(m("h3", "Theme"));
     nodes.push(

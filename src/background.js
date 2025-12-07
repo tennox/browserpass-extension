@@ -15,6 +15,7 @@ var appID = "com.github.browserpass.native";
 var defaultSettings = {
     autoSubmit: false,
     gpgPath: null,
+    gitPath: null,
     stores: {},
     foreignFills: {},
     username: null,
